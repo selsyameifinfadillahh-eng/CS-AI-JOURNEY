@@ -4,7 +4,7 @@
 
 **Ringkasan singkat:** Membangun game tebak angka berbasis terminal sebagai program Python pertama yang terstruktur, tahan terhadap input tidak valid, serta terkelola dengan alur Git & GitHub yang benar.
 
-**Status:** ⬜ Belum dimulai · _[ubah menjadi 🟡 Sedang dikerjakan / ✅ Selesai setelah lulus]_
+**Status:** ✅ Selesai
 
 ---
 
@@ -17,12 +17,14 @@ _[isi setelah selesai: tempel screenshot terminal, grafik hasil, atau tautan dem
 ## Fitur
 
 ### Fitur Wajib
-- [ ] Menghasilkan angka acak dalam rentang yang dipilih (tingkat kesulitan: mudah, sedang, sulit).
-- [ ] Menampilkan petunjuk terlalu besar / terlalu kecil serta sisa percobaan.
-- [ ] Menangani input non-angka dan angka di luar rentang tanpa crash.
-- [ ] Menyimpan skor terbaik (percobaan tersedikit) selama sesi bermain dan opsi main ulang.
+
+- [x] Menghasilkan angka acak dalam rentang yang dipilih (tingkat kesulitan: mudah, sedang, sulit).
+- [x] Menampilkan petunjuk terlalu besar / terlalu kecil serta sisa percobaan.
+- [x] Menangani input non-angka dan angka di luar rentang tanpa crash.
+- [x] Menyimpan skor terbaik (percobaan tersedikit) selama sesi bermain dan opsi main ulang.
 
 ### Fitur Tambahan (Opsional)
+
 - _[isi setelah selesai: catat fitur stretch yang berhasil ditambahkan]_
 
 ---
@@ -55,25 +57,25 @@ _[isi setelah selesai: tambahkan variabel `.env` yang dibutuhkan atau tautan not
 ```text
 1-1-number-guessing-cli/
 ├── README.md
-├── requirements.txt       # _[buat saat mulai modul]_
 ├── src/
-│   └── .gitkeep
+│   └── main.py
 ├── tests/
-│   └── .gitkeep
+│   └── test_logic.py
 └── labs/
-    └── .gitkeep
+    ├── halo_age.py
+    └── lab_1_1.py
 ```
 
 ---
 
 ## Hasil & Metrik
 
-| Metrik | Target Wajib | Hasil Aktual | Status |
-|---|---|---|---|
-| Game berjalan end-to-end | Dapat dimainkan dari awal sampai menang/kalah & main ulang | _[isi setelah selesai]_ | ⬜ |
-| Validasi input non-angka | Tidak crash saat diberi huruf, simbol, atau string kosong | _[isi setelah selesai]_ | ⬜ |
-| Riwayat commit Git | ≥ 5 commit bermakna dengan pesan yang jelas | _[isi setelah selesai]_ | ⬜ |
-| Publikasi GitHub | Sudah ter-push ke repositori remote di GitHub | _[isi setelah selesai]_ | ⬜ |
+| Metrik                   | Target Wajib                                               | Hasil Aktual                                                       | Status |
+| ------------------------ | ---------------------------------------------------------- | ------------------------------------------------------------------ | ------ |
+| Game berjalan end-to-end | Dapat dimainkan dari awal sampai menang/kalah & main ulang | Berjalan end-to-end (Mudah 1–50, Sedang 1–100, Sulit 1–500, replay) | ✅      |
+| Validasi input non-angka | Tidak crash saat diberi huruf, simbol, atau string kosong  | Ditangani via `parse_guess()` dengan `try/except ValueError`       | ✅      |
+| Riwayat commit Git       | ≥ 5 commit bermakna dengan pesan yang jelas                | 6 commit bermakna (lab, v1, v2, v3, unit test, dokumentasi)        | ✅      |
+| Publikasi GitHub         | Sudah ter-push ke repositori remote di GitHub              | Ter-push ke repositori `CS-AI-JOURNEY`                             | ✅      |
 
 _[isi setelah selesai: sertakan ringkasan pengamatan, tabel perbandingan, atau link grafik di sini]_
 
@@ -85,21 +87,33 @@ _[isi setelah selesai: sertakan ringkasan pengamatan, tabel perbandingan, atau l
 python -m unittest discover -s tests  # atau jalankan skenario uji manual di bawah
 ```
 
-_[isi setelah selesai: tempel ringkasan output tes / coverage terakhir]_
+```text
+test_compare_guess (test_logic.TestGameLogic.test_compare_guess) ... ok
+test_parse_guess_invalid (test_logic.TestGameLogic.test_parse_guess_invalid) ... ok
+test_parse_guess_valid (test_logic.TestGameLogic.test_parse_guess_valid) ... ok
+
+Ran 3 tests in 0.000s — OK
+```
 
 ---
 
 ## Apa yang Saya Pelajari
 
-- _[isi setelah selesai: 3–5 poin konsep paling penting yang baru benar-benar dipahami saat membangun proyek ini]_
+- Perbedaan file kode `.py` (resep instruksi) vs Terminal (tempat menjalankan `python ...` dan interaksi `input()`).
+- Fungsi `input()` selalu mengembalikan `str` sehingga wajib dikonversi dengan `int()` di dalam `try/except ValueError`.
+- Alur kontrol Python: fungsi (`def`/`return`), percabangan (`if/elif/else`), operator `and` vs `or`, dan perulangan (`while`, `break`, `continue`).
+- Memisahkan logika murni (`parse_guess`, `compare_guess`) dengan guard `if __name__ == "__main__":` agar bisa diuji otomatis memakai `unittest`.
+- Alur dasar Git & GitHub (`git add`, `git commit`, `git push`) serta peran `.gitignore`.
 
 ---
 
 ## Tantangan & Solusi
 
-| Tantangan / Bug | Penyebab Akar | Solusi yang Diterapkan |
-|---|---|---|
-| _[isi setelah selesai]_ | _[isi setelah selesai]_ | _[isi setelah selesai]_ |
+| Tantangan / Bug                                 | Penyebab Akar                                                        | Solusi yang Diterapkan                                                      |
+| ----------------------------------------------- | -------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| `ModuleNotFoundError: No module named 'src'`    | Menjalankan `test_logic.py` langsung dari folder yang salah          | Pindah ke folder `1-1-number-guessing-cli` lalu `python -m unittest discover -s tests` |
+| `IndentationError` & kode dobel saat refactor   | Blok kode baru disalin ke tengah kode lama tanpa merapikan `Tab`     | Memisahkan fungsi logika di atas, membungkus game di `def play_game():`, dan memakai `if __name__ == "__main__":` |
+| Input huruf/angka luar rentang bikin error      | `input()` bertipe `str` dan tanpa pengecekan rentang                 | Membuat fungsi `parse_guess()` dengan `try/except ValueError` dan cek `< 1 or > max_value` |
 
 ---
 
