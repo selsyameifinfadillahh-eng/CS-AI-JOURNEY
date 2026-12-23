@@ -14,7 +14,7 @@ Membangun cara berpikir algoritmik, penguasaan Python 3.12 dari dasar hingga OOP
 | ID | Minggu | Judul Modul | Proyek Portofolio | Status |
 |---|---|---|---|---|
 | 1.1 | W1 | Setup, Cara Kerja Komputer & Program Pertama | [1-1-number-guessing-cli](1-1-number-guessing-cli/README.md) | ✅ |
-| 1.2 | W2 | Python Dasar: Variabel, Tipe, Kondisi, Loop, Fungsi | [1-2-unit-converter-cli](1-2-unit-converter-cli/README.md) | ⬜ |
+| 1.2 | W2 | Python Dasar: Variabel, Tipe, Kondisi, Loop, Fungsi | [1-2-unit-converter-cli](1-2-unit-converter-cli/README.md) | ✅ |
 | 1.3 | W3 | Struktur Data Bawaan, File I/O, Exception & Debugging | [1-3-expense-tracker-cli](1-3-expense-tracker-cli/README.md) | ⬜ |
 | 1.4 | W4 | Modul/Paket, OOP, venv/pip, pytest & ruff | [1-4-library-system-oop](1-4-library-system-oop/README.md) | ⬜ |
 | 1.5 | W5 | Linux/CLI, Shell Scripting, Git Lanjut & GitHub Actions | [1-5-log-analyzer-cli](1-5-log-analyzer-cli/README.md) | ⬜ |

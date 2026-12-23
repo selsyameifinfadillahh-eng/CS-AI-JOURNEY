@@ -1,3 +1,4 @@
+
 # Computer Science & AI Engineering Portfolio (6-Month Track)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -17,7 +18,7 @@ Repositori kurikulum sekaligus portofolio GitHub perjalanan belajar **dari nol h
 
 ## Tentang Saya
 
-Halo! Saya **[M. Farhan Pattah]**, sedang membangun fondasi **Computer Science** dan **Artificial Intelligence Engineering** secara terstruktur, praktis, dan dapat diaudit lewat kode nyata di repositori ini.
+Halo! Saya **[M. Farhan Pattah] berlatar belakang S1-Farmasi dan tertarik dengan dunia AI**, sedang membangun fondasi **Computer Science** dan **Artificial Intelligence Engineering** secara terstruktur, praktis, dan dapat diaudit lewat kode nyata di repositori ini.
 
 - **Target peran:** AI Engineer Junior
 - **Prinsip belajar:** setiap teori langsung dipraktikkan hari yang sama, matematika ditulis sebagai kode Python/NumPy, **Coding Lab dikerjakan tanpa auto-complete AI**, dan setiap modul harus lulus proyek + Ujian Mandiri **≥ 80%**.
@@ -51,12 +52,12 @@ flowchart LR
 
 ## Progress Tracker
 
-> **Total:** `1 / 25` selesai (24 modul + 1 capstone). Centang `[x]` hanya jika **seluruh metrik proyek tercapai** dan **Ujian Mandiri ≥ 80%**.
+> **Total:** `2 / 25` selesai (24 modul + 1 capstone). Centang `[x]` hanya jika **seluruh metrik proyek tercapai** dan **Ujian Mandiri ≥ 80%**.
 
 ### Fase 1 — Fondasi Pemrograman (W1–W5)
 
 - [X] **Modul 1.1** (W1) — Setup, Cara Kerja Komputer & Program Pertama (`1-1-number-guessing-cli`)
-- [ ] **Modul 1.2** (W2) — Python Dasar: Variabel, Tipe, Kondisi, Loop & Fungsi (`1-2-unit-converter-cli`)
+- [X] **Modul 1.2** (W2) — Python Dasar: Variabel, Tipe, Kondisi, Loop & Fungsi (`1-2-unit-converter-cli`)
 - [ ] **Modul 1.3** (W3) — Struktur Data Bawaan, File I/O, Exception & Debugging (`1-3-expense-tracker-cli`)
 - [ ] **Modul 1.4** (W4) — Modul/Paket, OOP, venv/pip, pytest & ruff (`1-4-library-system-oop`)
 - [ ] **Modul 1.5** (W5) — Linux/CLI, Shell Scripting, Git Lanjut & GitHub Actions (`1-5-log-analyzer-cli`)
@@ -109,7 +110,7 @@ flowchart LR
 | No | Proyek                                                                                               | Fase | Skill Utama                             | Target Metrik Utama                                | Status |
 | -- | ---------------------------------------------------------------------------------------------------- | ---- | --------------------------------------- | -------------------------------------------------- | ------ |
 | 1  | [1-1-number-guessing-cli](01-programming-foundations/1-1-number-guessing-cli/README.md)               | F1   | Python, CLI, Git/GitHub                 | Validasi input aman, ≥ 5 commit, ter-push         | ✅     |
-| 2  | [1-2-unit-converter-cli](01-programming-foundations/1-2-unit-converter-cli/README.md)                 | F1   | Fungsi, kontrol alur, `assert`        | ≥ 4 kategori, 100% self-check lulus               | ⬜     |
+| 2  | [1-2-unit-converter-cli](01-programming-foundations/1-2-unit-converter-cli/README.md)                 | F1   | Fungsi, kontrol alur, `assert`        | ≥ 4 kategori, 100% self-check lulus               | ✅     |
 | 3  | [1-3-expense-tracker-cli](01-programming-foundations/1-3-expense-tracker-cli/README.md)               | F1   | JSON/CSV, exception, `pdb`            | Persisten, tahan file korup, ≥ 10 uji manual      | ⬜     |
 | 4  | [1-4-library-system-oop](01-programming-foundations/1-4-library-system-oop/README.md)                 | F1   | OOP, `venv`, `pytest`, `ruff`     | Coverage ≥ 80%, `ruff` 0 error                  | ⬜     |
 | 5  | [1-5-log-analyzer-cli](01-programming-foundations/1-5-log-analyzer-cli/README.md)                     | F1   | Linux/Bash, `argparse`, PR, CI        | 100k baris < 5 dtk, CI hijau, ≥ 1 PR merged       | ⬜     |
